@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410">
+
+<defs>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M30 0H0V30" fill="none" stroke="#173047" stroke-width=".5"/>
+  </pattern>
+</defs>
+
+<rect width="900" height="410" rx="15" fill="#080F1C"/>
+<rect width="900" height="410" rx="15" fill="url(#grid)"/>
+<rect x="12" y="12" width="876" height="386" rx="10" fill="none" stroke="#23445B"/>
+
+<g font-family="monospace">
+
+  <circle cx="35" cy="38" r="5" fill="#00E6A8">
+    <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="52" y="43" fill="#00D9FF" font-size="20" font-weight="bold">PRAVEEN // SECURITY OPERATIONS</text>
+
+  <text x="865" y="43" text-anchor="end" fill="#00E6A8" font-size="12">PORTFOLIO MODE</text>
+
+  <path d="M30 62H870" stroke="#23445B"/>
+
+  <rect x="30" y="61" width="100" height="2" fill="#00D9FF">
+    <animate attributeName="x" values="30;770;30" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- FEATURED PROJECTS -->
+
+  <rect x="30" y="82" width="195" height="88" rx="8" fill="#101D2D" stroke="#23445B"/>
+  <text x="48" y="122" fill="#00D9FF" font-size="28" font-weight="bold">04</text>
+  <text x="48" y="148" fill="#94A3B8" font-size="12">FEATURED PROJECTS</text>
+
+  <!-- PRIMARY DOMAIN -->
+
+  <rect x="245" y="82" width="195" height="88" rx="8" fill="#101D2D" stroke="#23445B"/>
+  <text x="263" y="122" fill="#00E6A8" font-size="28" font-weight="bold">CYBER</text>
+  <text x="263" y="148" fill="#94A3B8" font-size="12">PRIMARY DOMAIN</text>
+
+  <!-- RESEARCH INTEREST -->
+
+  <rect x="460" y="82" width="195" height="88" rx="8" fill="#101D2D" stroke="#23445B"/>
+  <text x="478" y="122" fill="#A78BFA" font-size="28" font-weight="bold">PQC</text>
+  <text x="478" y="148" fill="#94A3B8" font-size="12">RESEARCH INTEREST</text>
+
+  <!-- LEARNING STATUS -->
+
+  <rect x="675" y="82" width="195" height="88" rx="8" fill="#101D2D" stroke="#23445B"/>
+  <text x="693" y="122" fill="#00E6A8" font-size="28" font-weight="bold">ACTIVE</text>
+  <text x="693" y="148" fill="#94A3B8" font-size="12">BUILDER STATUS</text>
+
+  <!-- SECURITY MODULES (6 synced with README) -->
+
+  <text x="35" y="196" fill="#00D9FF" font-size="14">SECURITY MODULES</text>
+
+  <circle cx="40" cy="217" r="4" fill="#00E6A8"/>
+  <text x="55" y="222" fill="#D5E5F5" font-size="14">Ethical Hacking &amp; AppSec</text>
+
+  <circle cx="40" cy="241" r="4" fill="#00E6A8"/>
+  <text x="55" y="246" fill="#D5E5F5" font-size="14">Autonomous WAF &amp; Patching</text>
+
+  <circle cx="40" cy="265" r="4" fill="#00E6A8"/>
+  <text x="55" y="270" fill="#D5E5F5" font-size="14">Post-Quantum Cryptography</text>
+
+  <circle cx="40" cy="289" r="4" fill="#00E6A8"/>
+  <text x="55" y="294" fill="#D5E5F5" font-size="14">Email Security &amp; Anti-Phishing</text>
+
+  <circle cx="40" cy="313" r="4" fill="#00E6A8"/>
+  <text x="55" y="318" fill="#D5E5F5" font-size="14">Kernel &amp; Network Defense</text>
+
+  <circle cx="40" cy="337" r="4" fill="#00E6A8"/>
+  <text x="55" y="342" fill="#D5E5F5" font-size="14">On-Device Edge AI Systems</text>
+
+  <!-- ANIMATED RADAR -->
+
+  <g transform="translate(740 270)">
+
+    <circle r="85" fill="#061B20" stroke="#17634F"/>
+    <circle r="60" fill="none" stroke="#17634F"/>
+    <circle r="35" fill="none" stroke="#17634F"/>
+
+    <path d="M-85 0H85 M0 -85V85" stroke="#17634F"/>
+
+    <g>
+      <path d="M0 0L0 -85A85 85 0 0 1 74 -42Z" fill="#00E6A8" opacity=".2"/>
+      <path d="M0 0L74 -42" stroke="#00E6A8" stroke-width="2"/>
+
+      <animateTransform attributeName="transform"
+        type="rotate"
+        from="0"
+        to="360"
+        dur="4s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <circle cx="25" cy="-40" r="4" fill="#00E6A8">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+  </g>
+
+  <!-- TERMINAL FOOTER -->
+
+  <rect x="30" y="370" width="840" height="23" rx="4" fill="#142536"/>
+
+  <text x="42" y="386" fill="#00D9FF" font-size="12">praveen@callerboom:~$ secure --patch --defend&#160;<tspan fill="#00D9FF">&#9608;<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+
+</g>
+</svg>
