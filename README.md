@@ -343,9 +343,9 @@ Every commit is a step toward building a safer, faster, quantum-ready digital wo
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/callerboom/praveen_git/output/github-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/callerboom/praveen_git/output/github-snake.svg"/>
-<img width="100%" src="https://raw.githubusercontent.com/callerboom/praveen_git/output/github-snake.svg" alt="Contribution Snake"/>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/callerboom/callerboom/output/github-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/callerboom/callerboom/output/github-snake.svg"/>
+<img width="100%" src="https://raw.githubusercontent.com/callerboom/callerboom/output/github-snake.svg" alt="Contribution Snake"/>
 </picture>
 
 </div>
